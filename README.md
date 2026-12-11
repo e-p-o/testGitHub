@@ -21,4 +21,4 @@ $$
 \int_{-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}
 $$
 
-
+I will now try super script via the keyboard first:  x² + x³. And then via sub-/superscripting a^2 and y_1 .
