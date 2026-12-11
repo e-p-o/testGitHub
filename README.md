@@ -12,6 +12,7 @@ That is so funny! :joy:  I need to highlight these very important words Pythagor
 The Pythagorean theorem is $a^2 + b^2 = c^2$.
 
 And now some math, just for fun:
+
 $$
 \int_{-\infty}^{\infty} e^{-x^2} dx = \sqrt{\pi}
 $$
