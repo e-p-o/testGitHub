@@ -10,7 +10,7 @@ def fahrenheit_to_celsius(f: float) -> float:
 
 
 def main() -> None:
-    print("Temperature Converter")
+    print("Temperatur Konverter")
     print("  1) Celsius -> Fahrenheit")
     print("  2) Fahrenheit -> Celsius")
     print("  q) Quit")
@@ -19,7 +19,7 @@ def main() -> None:
         choice = input("\nChoose an option (1/2/q): ").strip().lower()
 
         if choice == "q":
-            print("Goodbye!")
+            print("Ciao!")
             break
 
         if choice not in ("1", "2"):
