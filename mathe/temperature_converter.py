@@ -1,4 +1,4 @@
-"""Simple temperature converter: Celsius <-> Fahrenheit."""
+"""Temperaturumwandlung: Celsius <-> Fahrenheit."""
 
 
 def celsius_to_fahrenheit(c: float) -> float:
@@ -10,26 +10,26 @@ def fahrenheit_to_celsius(f: float) -> float:
 
 
 def main() -> None:
-    print("Temperatur Konverter")
+    print("Temperatur Umwandlung:")
     print("  1) Celsius -> Fahrenheit")
     print("  2) Fahrenheit -> Celsius")
-    print("  q) Quit")
+    print("  q) Verlassen")
 
     while True:
-        choice = input("\nChoose an option (1/2/q): ").strip().lower()
+        choice = input("\nWähle eine Option (1/2/q): ").strip().lower()
 
         if choice == "q":
             print("Ciao!")
             break
 
         if choice not in ("1", "2"):
-            print("Invalid choice, please enter 1, 2 or q.")
+            print("Ungültige Eingabe, bitte wähle 1, 2 oder q.")
             continue
 
         try:
-            value = float(input("Enter the temperature: ").replace(",", "."))
+            value = float(input("Temperatur: ").replace(",", "."))
         except ValueError:
-            print("That's not a valid number, try again.")
+            print("Eingabe ist keine gültige Zahl, bitte nochmal.")
             continue
 
         if choice == "1":
